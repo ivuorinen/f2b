@@ -21,7 +21,7 @@ concurrency:
 # pinned; Renovate bumps it via the customManagers:githubActionsVersions preset.
 env:
   # renovate: datasource=github-releases depName=jdx/mise
-  MISE_VERSION: v2026.11.8
+  MISE_VERSION: v2026.12.0
 
 jobs:
   govulncheck:
