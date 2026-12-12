@@ -28,4 +28,4 @@ jobs:
       issues: write # label and close stale issues
       pull-requests: write # label and close stale pull requests
     steps:
-      - uses: ivuorinen/actions/stale@c2e2ccede917b5f083bc91fab614bfde03de029b # v2026.12.10
+      - uses: ivuorinen/actions/stale@6997c9404f99e903044b42cb9201b503e7721234 # v2026.12.11
