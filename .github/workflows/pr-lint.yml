@@ -65,7 +65,7 @@ jobs:
       - name: Run PR Lint
         # Custom PR linting action that performs additional PR-specific checks
         # https://github.com/ivuorinen/actions
-        uses: ivuorinen/actions/pr-lint@ace3c4a945f39cabb07f75f44372dd528505b26f # v2026.12.14
+        uses: ivuorinen/actions/pr-lint@52369057f19e3ab316f568973e8c8516b3429a1c # v2026.12.15
 
   prek:
     name: prek
