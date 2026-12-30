@@ -22,7 +22,7 @@ idiomatic_version_file_enable_tools = ["go"]
 actionlint = "1.7.12"
 checkov = "3.4.17"
 cosign = "3.1.7"
-editorconfig-checker = "4.0.2"
+editorconfig-checker = "4.1.0"
 goreleaser = "2.20.7"
 markdownlint-cli2 = "0.24.2"
 # node runs the npm: tools; uv installs the pypi: tools.
